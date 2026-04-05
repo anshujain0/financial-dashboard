@@ -1,0 +1,88 @@
+export const transactions = [
+  // Jan Data
+  { id: 1,  date: "2024-01-03", description: "Salary - January",           amount: 52000, type: "income",  category: "Salary" },
+  { id: 2,  date: "2024-01-05", description: "Zomato - Dinner",            amount: 480,   type: "expense", category: "Food" },
+  { id: 3,  date: "2024-01-08", description: "Electricity Bill",           amount: 1850,  type: "expense", category: "Utilities" },
+  { id: 4,  date: "2024-01-10", description: "Amazon - Headphones",        amount: 2999,  type: "expense", category: "Shopping" },
+  { id: 5,  date: "2024-01-15", description: "Netflix Subscription",       amount: 649,   type: "expense", category: "Entertainment" },
+  { id: 6,  date: "2024-01-18", description: "Petrol - Bike",              amount: 600,   type: "expense", category: "Transport" },
+  { id: 7,  date: "2024-01-20", description: "Bitcoin Purchase (0.002 BTC)", amount: 7200, type: "expense", category: "Crypto" },
+  { id: 8,  date: "2024-01-22", description: "Freelance - Web Project",    amount: 8000,  type: "income",  category: "Freelance" },
+  { id: 9,  date: "2024-01-25", description: "Grocery - BigBasket",        amount: 1200,  type: "expense", category: "Food" },
+  { id: 10, date: "2024-01-28", description: "Gym Membership",             amount: 1500,  type: "expense", category: "Health" },
+  { id: 11, date: "2024-01-31", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+
+  // Feb Data
+  { id: 12, date: "2024-02-01", description: "Salary - February",          amount: 52000, type: "income",  category: "Salary" },
+  { id: 13, date: "2024-02-05", description: "Mobile Recharge",            amount: 399,   type: "expense", category: "Utilities" },
+  { id: 14, date: "2024-02-08", description: "Uber - Office commute",      amount: 350,   type: "expense", category: "Transport" },
+  { id: 15, date: "2024-02-10", description: "Myntra - Clothes",           amount: 1800,  type: "expense", category: "Shopping" },
+  { id: 16, date: "2024-02-14", description: "Valentine Dinner",           amount: 2400,  type: "expense", category: "Food" },
+  { id: 17, date: "2024-02-15", description: "Freelance - Logo Design",    amount: 3500,  type: "income",  category: "Freelance" },
+  { id: 18, date: "2024-02-18", description: "Doctor Consultation",        amount: 800,   type: "expense", category: "Health" },
+  { id: 19, date: "2024-02-20", description: "Spotify Premium",            amount: 119,   type: "expense", category: "Entertainment" },
+  { id: 20, date: "2024-02-25", description: "Grocery - D-Mart",           amount: 980,   type: "expense", category: "Food" },
+  { id: 21, date: "2024-02-28", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+
+  // March Data
+  { id: 22, date: "2024-03-01", description: "Salary - March",             amount: 52000, type: "income",  category: "Salary" },
+  { id: 23, date: "2024-03-05", description: "Electricity Bill",           amount: 1600,  type: "expense", category: "Utilities" },
+  { id: 24, date: "2024-03-10", description: "Ethereum Purchase (0.05 ETH)", amount: 4500, type: "expense", category: "Crypto" },
+  { id: 25, date: "2024-03-12", description: "Holi Celebration - Shopping", amount: 1200, type: "expense", category: "Shopping" },
+  { id: 26, date: "2024-03-15", description: "Freelance - Dashboard UI",   amount: 12000, type: "income",  category: "Freelance" },
+  { id: 27, date: "2024-03-18", description: "Pharmacy",                   amount: 430,   type: "expense", category: "Health" },
+  { id: 28, date: "2024-03-22", description: "Swiggy - Lunch",             amount: 320,   type: "expense", category: "Food" },
+  { id: 29, date: "2024-03-25", description: "Grocery - BigBasket",        amount: 1450,  type: "expense", category: "Food" },
+  { id: 30, date: "2024-03-28", description: "Netflix + Prime Bundle",     amount: 899,   type: "expense", category: "Entertainment" },
+  { id: 31, date: "2024-03-31", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+
+  // Apr Data
+  { id: 32, date: "2024-04-01", description: "Salary - April",             amount: 55000, type: "income",  category: "Salary" },
+  { id: 33, date: "2024-04-03", description: "Petrol - Bike",              amount: 650,   type: "expense", category: "Transport" },
+  { id: 34, date: "2024-04-06", description: "Amazon - Keyboard",          amount: 1599,  type: "expense", category: "Shopping" },
+  { id: 35, date: "2024-04-10", description: "Water & Internet Bill",      amount: 1100,  type: "expense", category: "Utilities" },
+  { id: 36, date: "2024-04-14", description: "Zomato - Weekend Dinner",    amount: 760,   type: "expense", category: "Food" },
+  { id: 37, date: "2024-04-16", description: "Freelance - Mobile App UI",  amount: 9000,  type: "income",  category: "Freelance" },
+  { id: 38, date: "2024-04-20", description: "Gym Membership",             amount: 1500,  type: "expense", category: "Health" },
+  { id: 39, date: "2024-04-22", description: "Rapido - Daily commute",     amount: 280,   type: "expense", category: "Transport" },
+  { id: 40, date: "2024-04-25", description: "Grocery - Reliance Fresh",   amount: 1350,  type: "expense", category: "Food" },
+  { id: 41, date: "2024-04-30", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+
+  // May Data
+  { id: 42, date: "2024-05-01", description: "Salary - May",               amount: 55000, type: "income",  category: "Salary" },
+  { id: 43, date: "2024-05-04", description: "Electricity Bill",           amount: 2100,  type: "expense", category: "Utilities" },
+  { id: 44, date: "2024-05-07", description: "Flipkart - Shoes",           amount: 2299,  type: "expense", category: "Shopping" },
+  { id: 45, date: "2024-05-10", description: "Movie - PVR Tickets",        amount: 900,   type: "expense", category: "Entertainment" },
+  { id: 46, date: "2024-05-12", description: "Freelance - Branding Work",  amount: 6000,  type: "income",  category: "Freelance" },
+  { id: 47, date: "2024-05-15", description: "Grocery - BigBasket",        amount: 1680,  type: "expense", category: "Food" },
+  { id: 48, date: "2024-05-18", description: "Swiggy - Late night",        amount: 420,   type: "expense", category: "Food" },
+  { id: 49, date: "2024-05-22", description: "Uber - Airport drop",        amount: 550,   type: "expense", category: "Transport" },
+  { id: 50, date: "2024-05-25", description: "Pharmacy & Vitamins",        amount: 680,   type: "expense", category: "Health" },
+  { id: 51, date: "2024-05-31", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+
+  // June Data
+  { id: 52, date: "2024-06-01", description: "Salary - June",              amount: 55000, type: "income",  category: "Salary" },
+  { id: 53, date: "2024-06-04", description: "Mobile Recharge",            amount: 399,   type: "expense", category: "Utilities" },
+  { id: 54, date: "2024-06-06", description: "Amazon - Books",             amount: 850,   type: "expense", category: "Shopping" },
+  { id: 55, date: "2024-06-10", description: "Zomato - Office lunch",      amount: 380,   type: "expense", category: "Food" },
+  { id: 56, date: "2024-06-14", description: "Freelance - React Project",  amount: 15000, type: "income",  category: "Freelance" },
+  { id: 57, date: "2024-06-16", description: "Gym Membership",             amount: 1500,  type: "expense", category: "Health" },
+  { id: 58, date: "2024-06-18", description: "Petrol - Bike",              amount: 700,   type: "expense", category: "Transport" },
+  { id: 59, date: "2024-06-20", description: "Grocery - D-Mart",           amount: 1580,  type: "expense", category: "Food" },
+  { id: 60, date: "2024-06-22", description: "Netflix Subscription",       amount: 649,   type: "expense", category: "Entertainment" },
+  { id: 61, date: "2024-06-25", description: "Electricity Bill",           amount: 2300,  type: "expense", category: "Utilities" },
+  { id: 62, date: "2024-06-30", description: "House Rent",                 amount: 12000, type: "expense", category: "Rent" },
+];
+
+export const categoryColors = {
+  Salary:        "#22c55e",
+  Freelance:     "#6366f1",
+  Food:          "#f97316",
+  Rent:          "#ef4444",
+  Shopping:      "#a855f7",
+  Utilities:     "#eab308",
+  Transport:     "#06b6d4",
+  Entertainment: "#ec4899",
+  Health:        "#14b8a6",
+  Crypto:        "#f59e0b",
+};
